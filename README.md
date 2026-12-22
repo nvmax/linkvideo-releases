@@ -17,6 +17,7 @@
 <p align="center">
   <a href="https://github.com/nvmax/linkvideo-releases/releases/latest"><b>⬇ Download the latest installer</b></a>
   &nbsp;·&nbsp; <a href="#-getting-started">Getting started</a>
+  &nbsp;·&nbsp; <a href="docs/guide/1-song.md">Step-by-step guide</a>
   &nbsp;·&nbsp; <a href="#-requirements">Requirements</a>
   &nbsp;·&nbsp; <a href="#-troubleshooting">Troubleshooting</a>
 </p>
@@ -112,13 +113,16 @@ see pictures (for example Qwen-VL or Gemma 3) is needed for describing cards and
 
 ### 4. Make your first music video
 
-1. On the home screen, click **Music video**.
-2. **Song:** drop in your song, then **Get lyrics** to time every sung word (or paste the lyrics yourself).
-3. **Cast:** make your characters and places, or pick them from your library. Turn on **sings** for whoever lip-syncs.
-4. **Director's script:** describe your idea in a sentence or two. LinkVideo writes the story, the chapters and the shots.
-5. **Shots & timeline:** check the scenes, change anything you like, then render: one scene to test, or **all missing**.
-6. **Look & sound:** add colour looks, effects, transitions, titles and sound effects.
-7. **Export:** save the finished MP4.
+On the home screen, click **Music video**. LinkVideo walks you through six steps. Each has its own guide:
+
+| | Step | What happens |
+|---|---|---|
+| 🎵 | **[Song](docs/guide/1-song.md)** | Drop in your song and get the lyrics timed to every sung word. |
+| 🧑‍🎤 | **[Cast & places](docs/guide/2-cast.md)** | Make your characters and places, each with a sheet so they look the same everywhere. |
+| 📝 | **[Director's script](docs/guide/3-directors-script.md)** | Say your idea; the AI writes the story in chapters over the song and cuts it into scenes on the beat. |
+| 🎬 | **[Shots & timeline](docs/guide/4-shots-and-timeline.md)** | Every scene gets its camera shots, goes on the timeline, and renders on your card. |
+| 🎨 | **[Look & sound](docs/guide/5-look-and-sound.md)** | Colour looks, effects, transitions, titles, captions and sound effects. |
+| 📤 | **[Export](docs/guide/6-export.md)** | Save the finished MP4, or just a few scenes. |
 
 > 💡 **Tip:** render two or three scenes first (a sung line, a big group shot, an action moment) and check them
 > before rendering the whole song.
