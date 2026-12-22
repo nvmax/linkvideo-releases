@@ -2,6 +2,8 @@
 
 # 📝 Step 3: Director's script
 
+<p align="center"><img src="../images/step-script.jpg" alt="Director's script: the story in chapters laid over the song." width="100%"><br><sub><i>Director's script: the story in chapters laid over the song.</i></sub></p>
+
 The writing AI turns your idea into a story that follows the song.
 
 ## Your idea

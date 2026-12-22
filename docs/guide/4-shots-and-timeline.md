@@ -2,6 +2,8 @@
 
 # 🎬 Step 4: Shots & timeline
 
+<p align="center"><img src="../images/step-timeline.jpg" alt="Shots & timeline: the written shots, ready to put on the editing timeline." width="100%"><br><sub><i>Shots & timeline: the written shots, ready to put on the editing timeline.</i></sub></p>
+
 Each scene becomes the camera shots sent to the video model, then goes on the editing timeline to render.
 
 ## How it is filmed

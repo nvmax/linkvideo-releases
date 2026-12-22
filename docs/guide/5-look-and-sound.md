@@ -2,6 +2,8 @@
 
 # 🎨 Step 5: Look & sound
 
+<p align="center"><img src="../images/step-look.jpg" alt="Look & sound: settings on the left, the preview in the middle, the gallery of looks, effects and transitions on the right." width="100%"><br><sub><i>Look & sound: settings on the left, the preview in the middle, the gallery of looks, effects and transitions on the right.</i></sub></p>
+
 Finish the video in the same app: colour, effects, transitions, titles, captions and sound.
 
 ## Colour looks · 126

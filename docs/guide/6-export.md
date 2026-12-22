@@ -2,6 +2,8 @@
 
 # 📤 Step 6: Export
 
+<p align="center"><img src="../images/step-export.jpg" alt="Export: delivery presets and settings, with a summary that follows your choices." width="100%"><br><sub><i>Export: delivery presets and settings, with a summary that follows your choices.</i></sub></p>
+
 Save the finished music video as one file.
 
 ## What to export

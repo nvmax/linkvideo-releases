@@ -2,6 +2,8 @@
 
 # 🎵 Step 1: Song
 
+<p align="center"><img src="../images/step-song.jpg" alt="The Song step: the song's waveform, Get lyrics or paste your own, and every sung line with its time." width="100%"><br><sub><i>The Song step: the song's waveform, Get lyrics or paste your own, and every sung line with its time.</i></sub></p>
+
 Everything in LinkVideo is cut to your song, so it comes first.
 
 ## Choose your song

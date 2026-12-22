@@ -2,6 +2,8 @@
 
 # 🧑‍🎤 Step 2: Cast & places
 
+<p align="center"><img src="../images/step-cast.jpg" alt="Cast & places: every character and place of the video, each with its pictures." width="100%"><br><sub><i>Cast & places: every character and place of the video, each with its pictures.</i></sub></p>
+
 Your cast are the people (and creatures, and things) in the video, and your places are where it happens. LinkVideo
 keeps each one looking the same in every scene.
 
