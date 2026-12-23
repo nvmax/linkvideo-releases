@@ -5,6 +5,7 @@
 <p align="center">
   <a href="https://github.com/nvmax/linkvideo-releases/releases/latest"><img src="https://img.shields.io/github/v/release/nvmax/linkvideo-releases?label=download&style=for-the-badge&color=9d86ff" alt="Latest version"></a>
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-5ea2ff?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 10 and 11">
+  <img src="https://img.shields.io/badge/Linux-Ubuntu%20%7C%20Debian-e95420?style=for-the-badge&logo=linux&logoColor=white" alt="Linux: Ubuntu and Debian">
   <img src="https://img.shields.io/badge/NVIDIA-RTX-76b900?style=for-the-badge&logo=nvidia&logoColor=white" alt="NVIDIA RTX">
   <img src="https://img.shields.io/github/downloads/nvmax/linkvideo-releases/total?style=for-the-badge&color=ff7fbe" alt="Downloads">
 </p>
@@ -56,7 +57,7 @@ watchable video, with the same characters from the first scene to the last.
 
 | | Needed | Notes |
 |---|---|---|
-| **System** | Windows 10 or 11, 64-bit | |
+| **System** | Windows 10 or 11, 64-bit, or Linux (Ubuntu or Debian, x86_64) | Linux is new in 0.1.8. It was tested on Ubuntu 24.04. |
 | **Graphics card** | NVIDIA **RTX 20 series or newer** | RTX 50 series runs fastest. LinkVideo was built and tested on an RTX 5090 (32 GB). A card with **24 GB** of memory or more is recommended for H3 video. |
 | **NVIDIA driver** | **580 or newer** | LinkVideo checks this for you and links to the download if yours is older. |
 | **Memory** | 32 GB RAM or more | 64 GB is comfortable. |
@@ -78,6 +79,16 @@ watchable video, with the same characters from the first scene to the last.
 3. Leave **Open LinkVideo** ticked and click **Finish**.
 
 The installer adds a desktop shortcut, a Start menu entry and an entry in *Settings → Apps*.
+
+**On Linux (Ubuntu, Debian):** download **`linkvideo_x.y.z_amd64.deb`** from the same release, then:
+
+```
+sudo apt install ./linkvideo_x.y.z_amd64.deb
+linkvideo
+```
+
+The rest of the set-up is the same as on Windows. To update on Linux, install the newer package the same way:
+LinkVideo does not update itself there yet.
 
 ### 2. Get ready to render
 
